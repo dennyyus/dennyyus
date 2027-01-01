@@ -15,14 +15,12 @@ I started as an engineer, spent years leading product at [Kitabisa](https://kita
 
 ### Things I've made
 
-| | |
-|---|---|
-| **[Pokémon Sarah](https://dennyyus.github.io/sarah-poke-learning/)** | A Pokémon adventure I made for my daughter to learn numbers and letters |
-| **[Pokémon Arabic](https://dennyyus.github.io/poke-quran-learn-arabic/)** | Catch a Pokémon for every Arabic letter |
-| **[Seerah Atlas](https://seerahatlas.netlify.app/)** | The life of the Prophet ﷺ on an interactive map |
-| **[Daily Seerah Summary](https://seerahdailysummarizer.netlify.app/)** | Shaykh Yasir Qadhi's Seerah lectures, summarised in your inbox every morning |
-| **[Claude Code skills](https://github.com/dennyyus/skills)** | The skills I use for product thinking |
-| **[Local Kanban](https://github.com/dennyyus/local-kanban)** | A Kanban board in a single HTML file, with no login |
+- **[Pokémon Sarah](https://dennyyus.github.io/sarah-poke-learning/)**: A Pokémon adventure I made for my daughter to learn numbers and letters
+- **[Pokémon Arabic](https://dennyyus.github.io/poke-quran-learn-arabic/)**: Catch a Pokémon for every Arabic letter
+- **[Seerah Atlas](https://seerahatlas.netlify.app/)**: The life of the Prophet ﷺ on an interactive map
+- **[Daily Seerah Summary](https://seerahdailysummarizer.netlify.app/)**: Shaykh Yasir Qadhi's Seerah lectures, summarised in your inbox every morning
+- **[Claude Code skills](https://github.com/dennyyus/skills)**: The skills I use for product thinking
+- **[Local Kanban](https://github.com/dennyyus/local-kanban)**: A Kanban board in a single HTML file, with no login
 
 Outside of work: JRPGs, learning Japanese, and a bit of mathematics.
 
